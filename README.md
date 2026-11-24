@@ -2,6 +2,14 @@
 
 Repo for resources for course Big Data Infrastructures at the University of Fribourg
 
+## Assignments
+
+- [SQL 1](assignments/01)
+- [SQL 2](assignments/02)
+- [Redis](assignments/03)
+- [Neo4j](assignments/04)
+- [Spark](assignments/05)
+
 
 ## Docker Compose
 
