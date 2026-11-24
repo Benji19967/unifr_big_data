@@ -12,6 +12,8 @@ run = "redis-cli < data/bookshop_database.txt"
 [tasks.redis-stop]
 run = "redis-cli shutdown"
 
-[tasks.spark-start]
+[tasks.spark-sql]
 run = "spark-sql"
 
+[tasks.spark-python]
+run = "pyspark"
